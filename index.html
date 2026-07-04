@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Balloon Pop - Learn French Colors</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <!-- Top section for game information -->
+        <div class="header">
+            <div class="info-box">
+                <p>Niveau: <span id="level">1</span></p>
+            </div>
+            <div class="info-box">
+                <p>Score: <span id="score">0</span></p>
+            </div>
+            <div class="info-box">
+                <p>Temps: <span id="timer">60</span>s</p>
+            </div>
+        </div>
+
+        <!-- Instruction display -->
+        <div class="instruction-box">
+            <p id="instruction">Éclate seulement les ballons BLEUS</p>
+        </div>
+
+        <!-- Game area where balloons will float -->
+        <div class="game-area" id="game-area">
+            <!-- Balloons will be dynamically added here by JavaScript -->
+        </div>
+
+        <!-- End game screen (hidden by default) -->
+        <div class="end-screen" id="end-screen">
+            <h2>Jeu Terminé !</h2>
+            <p>Score Final: <span id="final-score">0</span></p>
+            <p>Ballons Corrects: <span id="correct-clicks">0</span></p>
+            <button id="replay-button">Rejouer</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
